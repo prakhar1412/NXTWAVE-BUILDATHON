@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Weather Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Weather Dashboard</h1>
+        </header>
+
+        <main class="weather-main">
+            <div class="current-weather" id="current-weather">
+                <div class="weather-icon" id="weather-icon">
+                    <!-- Weather icon will be inserted here -->
+                </div>
+                <div class="weather-info">
+                    <h2 id="city-name">Loading...</h2>
+                    <div class="temperature" id="temperature">--°C</div>
+                    <p class="description" id="description">Fetching weather...</p>
+                    <div class="details">
+                        <span id="humidity">Humidity: --%</span>
+                        <span id="wind-speed">Wind: -- km/h</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="search-section">
+                <div class="search-container">
+                    <input type="text" id="city-input" placeholder="Enter city name..." autocomplete="off">
+                    <button id="search-btn">Search</button>
+                </div>
+                <div class="unit-toggle">
+                    <label for="unit-switch">°C</label>
+                    <input type="checkbox" id="unit-switch">
+                    <label for="unit-switch">°F</label>
+                </div>
+                <div class="theme-toggle">
+                    <label for="theme-switch">Dynamic Background</label>
+                    <input type="checkbox" id="theme-switch" checked>
+                </div>
+            </div>
+
+            <div class="search-history" id="search-history">
+                <h3>Recent Searches</h3>
+                <ul id="history-list">
+                    <!-- History items will be inserted here -->
+                </ul>
+            </div>
+
+            <div class="forecast" id="forecast">
+                <h3>5-Day Forecast</h3>
+                <div class="forecast-cards">
+                    <!-- Forecast cards will be inserted here -->
+                </div>
+            </div>
+        </main>
+
+        <div class="error-message" id="error-message" style="display: none;">
+            <!-- Error messages will be displayed here -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
